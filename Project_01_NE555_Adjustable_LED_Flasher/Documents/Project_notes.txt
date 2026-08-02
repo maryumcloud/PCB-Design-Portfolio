@@ -1,0 +1,23 @@
+Project Name:
+NE555 Adjustable LED Flasher PCB
+
+Software:
+KiCad 10
+
+PCB Type:
+Single Layer PCB
+
+Components Used:
+- NE555 Timer IC
+- LED
+- Resistors
+- Capacitors
+- Potentiometer
+- Slide Switch
+- Terminal Block
+
+Features:
+- Adjustable LED blinking speed
+- Copper Pour (Ground Plane)
+- DRC Passed
+- Gerber Files Generated
